@@ -53,8 +53,8 @@ Technically speaking, strategy is a separate project. It is a gem that can be pu
 
 Create new directory for the project:
 
-    mkdir omniauth-myapp
-    cd omniauth-myapp
+    mkdir omniauth-my_app
+    cd omniauth-my_app
 
 In this section all path names will be relative to this newly created directory.
 
