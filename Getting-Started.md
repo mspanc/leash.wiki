@@ -1,6 +1,6 @@
 # Introduction
 
-## Overall architecture
+## General architecture
 
 You need to build 3 components to make leash working:
 
