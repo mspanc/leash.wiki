@@ -37,7 +37,7 @@ Customize generated migrations and model and then run migrations:
 
     rake db:migrate
 
-Then add this class to `config/initializers/leash_server.rb`:
+Then add this class to `config/initializers/leash.rb`:
 
 ``` ruby
 Leash.configure do |config|
